@@ -1,0 +1,36 @@
+{
+  "name": "wild-west-vibes-theme",
+  "displayName": "Wild West Vibes Theme",
+  "description": "A moody dark theme that harmonizes subdued cool and warm hues, drawing inspiration from Western landscapes. Crafted for a visually serene and immersive coding atmosphere, it deliberately omits red and green shades to ease visual fatigue and enhance concentration. With high readability and compatibility with various programming languages, this theme ensures a relaxed and efficient workspace for extended development sessions.",
+  "version": "0.0.1",
+  "publisher": "BrunoCardozo",
+  "engines": {
+    "vscode": "^1.96.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#564f64",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Wild West Vibes Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Wild West Vibes Theme-color-theme.json"
+      }
+    ]
+  },
+  "license": "SEE LICENSE IN LICENSE.md",
+  "homepage": "https://github.com/bruno-c-p/wild-west-vibes-theme",
+  "bugs": {
+    "url": "https://github.com/bruno-c-p/wild-west-vibes-theme/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bruno-c-p/wild-west-vibes-theme"
+  }
+}
